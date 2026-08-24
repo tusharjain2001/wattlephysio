@@ -1,0 +1,22 @@
+# Debug screenshots dropped in the repo root by Playwright sessions
+/*.png
+/*.jpg
+/*.jpeg
+/*.webp
+
+# Playwright MCP session output (snapshots, console logs, traces)
+.playwright-mcp/
+
+# Full-resolution Figma exports. These are NOT needed to build:
+# every raster asset is already uploaded to the Squarespace asset library,
+# and assets-web/ holds the downsized re-exports the build actually uses.
+# Re-export from Figma with download_assets if you ever need the originals.
+assets/carousel/
+assets/cta/
+assets/services/
+assets/team/
+
+# OS / editor noise
+Thumbs.db
+.DS_Store
+node_modules/
